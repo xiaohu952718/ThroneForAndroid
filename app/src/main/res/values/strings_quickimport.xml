@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  改造方式：把本文件原样复制到 app/src/main/res/values/ 下即可（新建文件，不改动 strings.xml）。
+  如需 translations，可在 values-zh-rCN/ 下放同名中文版。
+-->
+<resources>
+    <string name="quick_import_title">一键导入免费代理</string>
+    <string name="quick_import_failed">导入失败：%1$s</string>
+</resources>

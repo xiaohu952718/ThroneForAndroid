@@ -46,7 +46,7 @@ object QuickImport {
      * 规则集名 geoip-cn / geosite-cn / geosite-geolocation-cn / geosite-category-anticensorship
      * 均为官方清单（srslist.h）中的准确名称。RouteShare.fromShareInput 支持这种纯规则数组（源码 fromLegacyArray）。
      */
-    const val BYPASS_CHINA_ROUTE_JSON = """
+    val BYPASS_CHINA_ROUTE_JSON = """
     [
       {"action": "hijack-dns", "protocol": "dns"},
       {"action": "route", "ip_is_private": true, "outbound": "direct"},

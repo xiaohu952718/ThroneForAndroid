@@ -1,5 +1,7 @@
 package io.nekohasekai.sagernet.ui
 
+import io.nekohasekai.sagernet.ui.quickimport.QuickImport
+
 import android.annotation.SuppressLint
 import android.app.ActivityManager
 import android.content.ActivityNotFoundException
@@ -416,6 +418,12 @@ class MainActivity : ThemedActivity(),
 
     fun displayFragmentWithId(@IdRes id: Int): Boolean {
         when (id) {
+            R.id.nav_quick_import -> {
+                QuickImport.start(this)
+                binding.drawerLayout.closeNavigation()
+                return false
+            }
+
             R.id.nav_configuration -> {
                 displayFragment(ConfigurationFragment())
             }
